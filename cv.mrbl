@@ -966,7 +966,7 @@ My research focuses helping people create personalized software tools that empow
 
 
       <div class="pub" data-marble-id="p7" data-marble-removable>
-        <div class="key" data-marble-id="p7-k" data-marble-editable>2026 [P7]</div>
+        <div class="key" data-marble-id="p7-k" data-marble-editable>2026 [P4]</div>
         <div class="body" data-marble-id="p7-b">
           <p class="title" data-marble-id="p7-t" data-marble-editable>Jacaranda: Grafting User-Editable Web Experiences Across Sites</p>
           <p class="authors" data-marble-id="p7-a"><span data-marble-id="p7-a1" data-marble-editable>Xinqi Zhang, Mingyuan Zhong, Longjie Guo, </span><strong data-marble-id="p7-me" data-marble-editable>Bryan Min</strong><span data-marble-id="p7-a2" data-marble-editable>, Yuanhao Zhang, Kai Lukoff</span></p>
@@ -975,7 +975,7 @@ My research focuses helping people create personalized software tools that empow
       </div>
 
       <div class="pub" data-marble-id="p6" data-marble-removable>
-        <div class="key" data-marble-id="p6-k" data-marble-editable>2026 [P6]</div>
+        <div class="key" data-marble-id="p6-k" data-marble-editable>2026 [P3]</div>
         <div class="body" data-marble-id="p6-b">
           <p class="title" data-marble-id="p6-t" data-marble-editable>Generative UI Alone Won’t Make Software Malleable</p>
           <p class="authors" data-marble-id="p6-a"><strong data-marble-id="p6-me" data-marble-editable>Bryan Min</strong></p>
@@ -983,8 +983,8 @@ My research focuses helping people create personalized software tools that empow
         </div>
       </div>
 
-      <div class="pub" data-marble-id="p5" data-marble-removable>
-        <div class="key" data-marble-id="p5-k" data-marble-editable>2026 [P5]</div>
+      <div data-cv-off="" class="pub" data-marble-id="p5" data-marble-removable>
+        <div class="key" data-marble-id="p5-k" data-marble-editable>2026 [P3]</div>
         <div class="body" data-marble-id="p5-b">
           <p class="title" data-marble-id="p5-t" data-marble-editable>User-Constructed Information Architecture as a Persistence Layer for GenUI</p>
           <p class="authors" data-marble-id="p5-a"><span data-marble-id="p5-a1" data-marble-editable>Eunhye Kim, Hyunjung Yi, Daeun Choi, </span><strong data-marble-id="p5-me" data-marble-editable>Bryan Min</strong><span data-marble-id="p5-a2" data-marble-editable>, Yue Jiang, Juho Kim</span></p>
@@ -992,8 +992,8 @@ My research focuses helping people create personalized software tools that empow
         </div>
       </div>
 
-      <div class="pub" data-marble-id="p4" data-marble-removable>
-        <div class="key" data-marble-id="p4-k" data-marble-editable>2026 [P4]</div>
+      <div data-cv-off="" class="pub" data-marble-id="p4" data-marble-removable>
+        <div class="key" data-marble-id="p4-k" data-marble-editable>2026 [P3]</div>
         <div class="body" data-marble-id="p4-b">
           <p class="title" data-marble-id="p4-t" data-marble-editable>User Agency in Runtime Malleable Software Under Change Aversion</p>
           <p class="authors" data-marble-id="p4-a"><span data-marble-id="p4-a1" data-marble-editable>Xinqi Zhang, </span><strong data-marble-id="p4-me" data-marble-editable>Bryan Min</strong><span data-marble-id="p4-a2" data-marble-editable>, Shizhao L. Liu, Kai Lukoff</span></p>
@@ -1002,7 +1002,7 @@ My research focuses helping people create personalized software tools that empow
       </div>
 
       <div class="pub" data-marble-id="p3" data-marble-removable>
-        <div class="key" data-marble-id="p3-k" data-marble-editable>2025 [P3]</div>
+        <div class="key" data-marble-id="p3-k" data-marble-editable>2025 [P2]</div>
         <div class="body" data-marble-id="p3-b">
           <p class="title" data-marble-id="p3-t" data-marble-editable>Feedforward in Generative AI: Opportunities for a Design Space</p>
           <p class="authors" data-marble-id="p3-a"><strong data-marble-id="p3-me" data-marble-editable>Bryan Min</strong><span data-marble-id="p3-a2" data-marble-editable> and Haijun Xia</span></p>
@@ -1010,7 +1010,7 @@ My research focuses helping people create personalized software tools that empow
         </div>
       </div>
 
-      <div class="pub" data-marble-id="p2" data-marble-removable>
+      <div data-cv-off="" class="pub" data-marble-id="p2" data-marble-removable>
         <div class="key" data-marble-id="p2-k" data-marble-editable>2024 [P2]</div>
         <div class="body" data-marble-id="p2-b">
           <p class="title" data-marble-id="p2-t" data-marble-editable>How do multiple LLM-powered conversational agents assist sensemaking and decision-making in an unfamiliar domain?</p>
