@@ -273,7 +273,6 @@
            commented out. A comment is not a candidate — nothing can switch to it
            and nothing checks it still reads. Here all three are in the file and
            one attribute says which is showing. -->
-      <p data-marble-id="jibzi6tb" data-marble-rich>My research centers around helping people build <b>personalized software tools</b> that are robust, adaptable, and aligned to their needs. To do this, I develop new toolkits and languages that give users more control over generated software.</p>
       <marble-alt data-marble-id="statement" data-label="Research statement" data-marble-active="v4">
         <div data-marble-alt="v1" data-marble-id="stmt-v1">
           <p data-marble-id="stmt-v1-b" data-marble-rich>Recently, I've been exploring malleable software under the world of generative user interfaces (GenUI). Generative AI can now automatically build almost anything we envision. Yet, we're still generating the same traditional interfaces we've always had. <b>How must we design generative interfaces differently compared to the traditional interfaces we have today? What must&nbsp;<i>GenUI Design</i> look like, as opposed to <i>UI Design</i>?</b></p>
@@ -287,7 +286,7 @@
         </div>
         <div data-marble-alt="v4" data-marble-id="8tjqhjye">
           
-          <p data-marble-id="urcz8py0" data-marble-rich><br></p>
+          <p data-marble-id="urcz8py0" data-marble-rich>My research centers around helping people build personalized software tools that are robust, adaptable, and aligned to their needs. To do this, I develop new toolkits and languages that give users more control over generated software.</p>
         </div>
         <div data-marble-alt="v5" data-marble-id="htx5ajqw">
           <p data-marble-rich data-marble-id="v5hvlo6j">Recently, I've been exploring malleable software under the world of generative user interfaces (GenUI). Generative AI can now automatically build almost anything we envision. Yet, we're still generating the same traditional interfaces we've always had. <b>How must we design generative interfaces differently compared to the traditional interfaces we have today? What must&nbsp;<i>GenUI Design</i> look like, as opposed to <i>UI Design</i>?</b></p>
@@ -605,7 +604,7 @@
   <!-- The label is typed and the date is not, so they are two elements. The
        script at the end of the file writes the date and nothing else, which
        is what keeps the wording here and only here. -->
-  <span data-marble-id="foot-t"><span data-marble-id="foot-l" data-marble-editable>Last Updated:</span> <span data-marble-id="foot-d">December 18, 2026</span></span>
+  <span data-marble-id="foot-t"><span data-marble-id="foot-l" data-marble-editable>Last Updated:</span> <span data-marble-id="foot-d">December 19, 2026</span></span>
 </footer>
   <script data-marble-id="flowwire">
 // The bio, as one page to write on.
