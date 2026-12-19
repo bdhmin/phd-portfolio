@@ -267,14 +267,14 @@
 
     <div class="bio" data-marble-id="bio">
       <h1 data-marble-id="name" data-marble-rich>Bryan Min</h1>
-      <p data-marble-id="bio-1" data-marble-rich>I'm a third-year Ph.D. student at <a class="tag tag-ucsd" href="https://ucsd.edu" target="_blank" rel="noreferrer">UC San Diego</a> doing research in Human-Computer Interaction. I work with <a class="tag tag-lab" href="https://hci.ucsd.edu/haijunxia" target="_blank" rel="noreferrer">Prof. Haijun Xia</a>&nbsp;as part of the <a class="tag tag-lab" href="https://hci.ucsd.edu/" target="_blank" rel="noreferrer">Foundation Interface Lab</a>.</p>
+      <p data-marble-id="bio-1" data-marble-rich>I'm a Ph.D. student&nbsp;at <a class="tag tag-ucsd" href="https://ucsd.edu" target="_blank" rel="noreferrer">UC San Diego</a>&nbsp;doing research in Human-AI Interaction. I am advised by&nbsp;<a class="tag tag-lab" href="https://hci.ucsd.edu/haijunxia" target="_blank" rel="noreferrer">Haijun Xia</a>&nbsp;as part of the <a class="tag tag-lab" href="https://hci.ucsd.edu/" target="_blank" rel="noreferrer">Foundation Interface Lab</a>. I've worked with researchers at <a href="https://www.microsoft.com/en-us/research/" class="tag" style="--tag-light: #047fdc; --tag-dark: #047fdc;" target="_blank" rel="noreferrer">Microsoft Research</a>, the <a href="https://allenai.org/" class="tag" style="--tag-light: #ec4bb9; --tag-dark: #ec4bb9" target="_blank" rel="noreferrer">Allen Institute for AI</a>, and <a href="https://www.kaist.ac.kr/en/" class="tag" style="--tag-light: #1148b6; --tag-dark: #1148b6" target="_blank" rel="noreferrer">KAIST</a>.</p>
 
       <!-- The research statement had three drafts in the old file: one live, two
            commented out. A comment is not a candidate — nothing can switch to it
            and nothing checks it still reads. Here all three are in the file and
            one attribute says which is showing. -->
-      <p data-marble-id="0fayi70v" data-marble-rich>My research centers around <b>Malleable Software</b>, software that users can easily and expressively modify and extend to their desired needs.</p>
-      <marble-alt data-marble-id="statement" data-label="Research statement" data-marble-active="v1">
+      <p data-marble-id="jibzi6tb" data-marble-rich>My research centers around helping people build <b>personalized software tools</b> that are robust, adaptable, and aligned to their needs. To do this, I develop new toolkits and languages that give users more control over generated software.</p>
+      <marble-alt data-marble-id="statement" data-label="Research statement" data-marble-active="v4">
         <div data-marble-alt="v1" data-marble-id="stmt-v1">
           <p data-marble-id="stmt-v1-b" data-marble-rich>Recently, I've been exploring malleable software under the world of generative user interfaces (GenUI). Generative AI can now automatically build almost anything we envision. Yet, we're still generating the same traditional interfaces we've always had. <b>How must we design generative interfaces differently compared to the traditional interfaces we have today? What must&nbsp;<i>GenUI Design</i> look like, as opposed to <i>UI Design</i>?</b></p>
         </div>
@@ -287,7 +287,10 @@
         </div>
         <div data-marble-alt="v4" data-marble-id="8tjqhjye">
           
-          <p data-marble-id="urcz8py0" data-marble-rich>Recently, I've been exploring malleable software under the world of generative user interfaces (GenUI). Generative AI can now automatically build so many kinds of interfaces for us. Traditional user interfaces show lists, widgets, text, images, and other forms of media. Now that generative UI is coming around, we're able to see that it can generate almost anything we envision. Yet, we're still generating the same traditional interfaces we've always had. <b>How must we design generative user interfaces differently compared to the traditional user interfaces we have today?</b></p>
+          <p data-marble-id="urcz8py0" data-marble-rich><br></p>
+        </div>
+        <div data-marble-alt="v5" data-marble-id="htx5ajqw">
+          <p data-marble-rich data-marble-id="v5hvlo6j">Recently, I've been exploring malleable software under the world of generative user interfaces (GenUI). Generative AI can now automatically build almost anything we envision. Yet, we're still generating the same traditional interfaces we've always had. <b>How must we design generative interfaces differently compared to the traditional interfaces we have today? What must&nbsp;<i>GenUI Design</i> look like, as opposed to <i>UI Design</i>?</b></p>
         </div>
       </marble-alt>
 
@@ -305,7 +308,7 @@
           <h2 data-marble-id="notice-v3-h" data-marble-editable>News</h2>
           <p data-marble-id="notice-v3-p" data-marble-rich><span class="stamp">Sept 28 - Oct 1</span>I attended UIST 2025 in Busan, South Korea to present <b>Meridian</b>.</p>
         </div>
-        <div class="aside" data-marble-alt="v1" data-marble-id="kb1xvfqo" data-marble-rich><p>I'm currently interning at <a href="https://allenai.org/" class="tag" style="--tag-light: #df26bd; --tag-dark: #df26bd" target="_blank" rel="noreferrer">Ai2</a> studying how scientists generate their own software interfaces for research.</p></div>
+        <div class="aside" data-marble-alt="v1" data-marble-id="kb1xvfqo" data-marble-rich><p>I'm currently at <a href="https://allenai.org/" class="tag" style="--tag-light: #df26bd; --tag-dark: #df26bd;" target="_blank" rel="noreferrer">Ai2</a> studying how scientists build personalized interfaces to accelerate their research.</p></div>
         <div data-label="Recruiting Students" class="aside" data-marble-alt="v5" data-marble-id="0v3evxdl">
           <h2 data-marble-editable data-marble-id="bmrc4j80">Research Opportunities</h2>
           <p data-marble-rich data-marble-id="gu7cwl4k">Meridian is now open-source! I'm currently looking for excited developers to join me in growing <a href="https://meridian-ui.com" target="_blank" rel="noopener noreferrer">Meridian</a>. If you're interested, please <a href="https://doi.org/10.1145/3746059.3747654" target="_blank" rel="noopener noreferrer">read the paper</a> and email me!</p>
@@ -602,7 +605,7 @@
   <!-- The label is typed and the date is not, so they are two elements. The
        script at the end of the file writes the date and nothing else, which
        is what keeps the wording here and only here. -->
-  <span data-marble-id="foot-t"><span data-marble-id="foot-l" data-marble-editable>Last Updated:</span> <span data-marble-id="foot-d">November 19, 2026</span></span>
+  <span data-marble-id="foot-t"><span data-marble-id="foot-l" data-marble-editable>Last Updated:</span> <span data-marble-id="foot-d">December 18, 2026</span></span>
 </footer>
   <script data-marble-id="flowwire">
 // The bio, as one page to write on.
